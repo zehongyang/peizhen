@@ -1,0 +1,13 @@
+
+.navbar {
+	background-color: #fff;
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	z-index: 999;
+}
+.navbar-content {
+	text-align: center;
+	font-weight: bold;
+}
