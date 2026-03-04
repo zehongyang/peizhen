@@ -1,1 +1,1 @@
-<view class="content"><image class="logo" src="{{a}}"></image><view class="text-area"><text class="title">{{b}}</text></view></view>
+<view><navbar u-i="da9bb402-0" bind:__l="__l"></navbar><notice u-i="da9bb402-1" bind:__l="__l"></notice></view>

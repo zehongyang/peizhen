@@ -1,22 +1,23 @@
 "use strict";
 const common_vendor = require("../../common/vendor.js");
-const common_assets = require("../../common/assets.js");
-const _sfc_main = {
-  data() {
-    return {
-      title: "Hello"
-    };
-  },
-  onLoad() {
-  },
-  methods: {}
-};
-function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
-  return {
-    a: common_assets._imports_0,
-    b: common_vendor.t($data.title)
-  };
+if (!Array) {
+  const _easycom_navbar2 = common_vendor.resolveComponent("navbar");
+  const _easycom_notice2 = common_vendor.resolveComponent("notice");
+  (_easycom_navbar2 + _easycom_notice2)();
 }
-const MiniProgramPage = /* @__PURE__ */ common_vendor._export_sfc(_sfc_main, [["render", _sfc_render]]);
-wx.createPage(MiniProgramPage);
+const _easycom_navbar = () => "../../components/navbar/navbar.js";
+const _easycom_notice = () => "../../components/notice/notice.js";
+if (!Math) {
+  (_easycom_navbar + _easycom_notice)();
+}
+const _sfc_main = {
+  __name: "index",
+  setup(__props) {
+    common_vendor.index.__f__("log", "at pages/index/index.vue:9", getApp().globalData.utils.getUserInfo());
+    return (_ctx, _cache) => {
+      return {};
+    };
+  }
+};
+wx.createPage(_sfc_main);
 //# sourceMappingURL=../../../.sourcemap/mp-weixin/pages/index/index.js.map

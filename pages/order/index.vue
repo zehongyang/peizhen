@@ -1,7 +1,6 @@
 <template>
 	<view>
-		<view>订单</view>
-		<navbar></navbar>
+		<view> 订单 </view>
 	</view>
 </template>
 

@@ -1,0 +1,1 @@
+<view wx:if="{{a}}" class="notice data-v-7ce0267d"><image class="data-v-7ce0267d" src="{{b}}"/><text class="data-v-7ce0267d">{{c}}</text><image class="data-v-7ce0267d" src="{{d}}" bindtap="{{e}}"/></view>

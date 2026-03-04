@@ -1,13 +1,38 @@
 
-.navbar {
-	background-color: #fff;
+.navbar.data-v-eaf4c2e5 {
 	position: fixed;
 	top: 0;
 	left: 0;
-	width: 100%;
 	z-index: 999;
+	width: 100%;
 }
-.navbar-content {
+.navbar-title.data-v-eaf4c2e5 {
+	display: flex;
+	gap: 8rpx;
+	align-items: center;
 	text-align: center;
-	font-weight: bold;
+	padding-left: 20rpx;
+}
+.navbar-title image.data-v-eaf4c2e5 {
+	width: 48rpx;
+	height: 48rpx;
+	border-radius: 50%;
+	margin-right: 10rpx;
+	display: block;
+}
+.navbar-title text.data-v-eaf4c2e5 {
+	font-size: 28rpx;
+}
+.navbar-title .navbar-search.data-v-eaf4c2e5 {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100%;
+	flex: 1;
+	border: 1rpx solid #ccc;
+	border-radius: 1000rpx;
+}
+.navbar-search text.data-v-eaf4c2e5 {
+	font-size: 24rpx;
+	color: gray;
 }
