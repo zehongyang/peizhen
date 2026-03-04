@@ -6932,7 +6932,7 @@ function isConsoleWritable() {
 function initRuntimeSocketService() {
   const hosts = "10.10.1.90,192.168.37.1,192.168.20.1,127.0.0.1,172.28.80.1";
   const port = "8090";
-  const id = "mp-weixin_hIHHsO";
+  const id = "mp-weixin_VRLj_S";
   const lazy = typeof swan !== "undefined";
   let restoreError = lazy ? () => {
   } : initOnError();

@@ -1,10 +1,24 @@
 "use strict";
-const common_vendor = require("../vendor.js");
+const common_js_http = require("./http.js");
 class Utils {
   getUserInfo() {
-    common_vendor.index.login({
-      success: (res) => {
-        common_vendor.index.__f__("log", "at common/js/utils.js:5", res);
+    return common_js_http.http.get("/auth/wxLogin", {
+      params: {
+        code: "1234"
+      }
+    });
+  }
+  getInitInfo() {
+    return common_js_http.http.get("/app/init", {
+      params: {
+        aid: "1"
+      }
+    });
+  }
+  getIndexInfo(id) {
+    return common_js_http.http.get("/Index/index", {
+      params: {
+        aid: id
       }
     });
   }
